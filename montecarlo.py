@@ -1,9 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-Модель Монте-Карло для выбора лучшего из трёх инвестиционных портфелей.
-Исходные данные: отчёт Portfolio Visualizer (Asset Allocation Report от 22.11.2026).
-Зависимости: numpy, pandas, matplotlib.  Запуск: python monte_carlo_model.py
-"""
 import os, json
 import numpy as np
 import pandas as pd
@@ -12,7 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 # ----------------------------------------------------------------------------
-# 1. ИСХОДНЫЕ ДАННЫЕ ИЗ ОТЧЁТА (стр. 2-3 и 17)
+# 1. ИСХОДНЫЕ ДАННЫЕ ИЗ ОТЧЁТА 
 # ----------------------------------------------------------------------------
 ASSETS = ["US Stock Market", "US Large Cap Value", "Total US Bond Market", "Gold"]
 CAGR = np.array([0.1104, 0.1044, 0.0489, 0.0589])   # годовая геометрическая доходность
